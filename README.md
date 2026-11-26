@@ -2626,7 +2626,7 @@ False
 
 # 11. Virtual Environments and Packages
 
-This tutorial provides a concise summary of Chapter 12 from the official Python Documentation ("Virtual Environments and Packages"), covering how to create, activate, and manage isolated Python environments using `venv` and manage dependencies with `pip`.
+This section provides a concise summary of Chapter 12 from the official Python Documentation ("Virtual Environments and Packages"), covering how to create, activate, and manage isolated Python environments using `venv` and manage dependencies with `pip`.
 
 ---
 
@@ -2753,7 +2753,7 @@ You can install, upgrade, and remove packages using the program named **`pip`**.
 
 # 12. Floating-Point Arithmetic: Issues and Limitations
 
-This tutorial provides a concise summary of Chapter 15 (and Appendix) from the official Python Documentation ("Floating-Point Arithmetic: Issues and Limitations"), covering base-2 representations, representation error, precision issues, and practical mitigation techniques.
+This section provides a concise summary of Chapter 15 (and Appendix) from the official Python Documentation ("Floating-Point Arithmetic: Issues and Limitations"), covering base-2 representations, representation error, precision issues, and practical mitigation techniques.
 
 ---
 
